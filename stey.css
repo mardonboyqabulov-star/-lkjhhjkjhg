@@ -1,0 +1,554 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+body {
+    background-color: #141414;
+    ;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.h1 {
+    color: #fff;
+}
+
+.katta {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+    padding: 20px;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+}
+
+.juu {
+    width: 188px;
+    height: 40px;
+    top: 112px;
+    left: 966px;
+    border-radius: 100px;
+    border-width: 2px;
+    angle: 0 deg;
+    opacity: 1;
+    background: #141414;
+    border: 2px solid #7F5AF0;
+    color: #fff
+}
+
+.meyin {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    color: #fff;
+    width: 1300px;
+    height: 60px;
+    top: 178px;
+    left: 106px;
+    border-radius: 20px;
+    border-width: 2px;
+    angle: 0 deg;
+    opacity: 0.9;
+    background: #191919;
+    border: 2px solid #404040;
+    margin: 0 auto;
+}
+
+.iuy {
+    width: 228px;
+    height: 38px;
+    top: 189px;
+    left: 761px;
+    border-radius: 100px;
+    angle: 0 deg;
+    opacity: 0.3;
+    background: #2CB67D;
+}
+
+.rasmlar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.rasmkkk {
+    width: 459px;
+    height: 312px;
+    top: 463px;
+    left: 589px;
+    angle: 0 deg;
+    opacity: 1;
+    border-radius: 20px;
+    border-width: 1px;
+
+}
+
+.rasmkkk2 {
+    width: 389px;
+    height: 505px;
+    top: 299px;
+    left: 1017px;
+    angle: 0 deg;
+    opacity: 1;
+    border-width: 1px;
+    border-radius: 20px;
+    border: 1px solid #404040;
+}
+
+.jkkk {
+    color: #fff;
+}
+
+
+.ppoii {
+    width: 348px;
+    height: 80px;
+    top: 692px;
+    left: 106px;
+    angle: 0 deg;
+    opacity: 1;
+    border-radius: 100px;
+    background: #7F5AF0;
+
+}
+
+.kkkkk {
+    font-size: 30px;
+    color: #fff;
+}
+
+body {
+    background: #0b0f14;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    padding: 20px;
+    border: 2px solid #00aaff;
+    border-radius: 12px;
+    width: 1300px;
+    height: 87px;
+    top: 865px;
+    left: 106px;
+    angle: 0 deg;
+    opacity: 1;
+    border-radius: 20px;
+    border-width: 1px;
+    margin: 50px auto;
+}
+
+.hoji2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+}
+
+.sonlar {
+    display: flex;
+    gap: 5px;
+}
+
+.kkoopp {
+    background: #291e1e;
+    padding: 10px 12px;
+    border-radius: 6px;
+    font-size: 18px;
+    color: #ffffff;
+}
+
+.text {
+    font-size: 14px;
+    color: #ccc;
+}
+
+
+.tttt {
+    color: #fff;
+    width: 538px;
+    height: 54px;
+    top: 1056px;
+    left: 106px;
+    angle: 0 deg;
+    opacity: 1;
+    padding: 30px;
+
+}
+
+.ranglarrrr {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+}
+
+.border {
+    border: 3px solid #404040;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.mmmm {
+    font-size: 23px;
+    color: #fff;
+
+}
+
+.sssss {
+    color: #fff;
+    font-size: 12px;
+}
+
+
+.jafar {
+    color: #fff;
+    font-size: 20px;
+    padding: 20px;
+}
+
+.hhh {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+    color: #fff;
+    width: 274;
+    height: 50px;
+    top: 2007px;
+    left: 165px;
+    angle: 0 deg;
+    opacity: 1;
+    border-radius: 25px;
+}
+
+.bjjhg {
+    border: 1px solid #2CB67D;
+    padding: 9px;
+    border-radius: 10px;
+    background-color: #2CB67D;
+}
+
+.yytt1 {
+    border: 3px solid #7F5AF0;
+    padding: 9px;
+    border-radius: 10px;
+}
+
+.temur {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 90px;
+}
+
+.ppjh {
+    color: #fff;
+    font-size: 26px;
+}
+
+.loopp {
+    color: #ccc;
+    font-size: 20px;
+    padding: 20px;
+}
+
+
+.jaji {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 60px;
+    color: #fff;
+    font-size: 30px;
+    border: 1px solid #2CB67D;
+    width: 64px;
+    height: 64px;
+    top: 2819px;
+    left: 108px;
+    angle: 0 deg;
+    opacity: 1;
+    background: #2CB67D;
+
+}
+
+.kkkkkee {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 60px;
+    color: #fff;
+    font-size: 30px;
+    border: 1px solid #4a2cb6;
+    width: 64px;
+    height: 64px;
+    top: 2819px;
+    left: 108px;
+    angle: 0 deg;
+    opacity: 1;
+}
+
+.Mardonboy {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.janpolat {
+    color: #fff;
+    font-size: 20px;
+    padding: 20px;
+}
+
+.ssss {
+    color: #ccc;
+}
+
+
+.marrr {
+    font-size: 30px;
+}
+
+.klavaer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-size: 20px;
+}
+
+.klavaer1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+.kjhf {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    width: 200px;
+    height: 60px;
+    top: 5664px;
+    left: 582px;
+    angle: 0 deg;
+    opacity: 1;
+    border-radius: 100px;
+    color: #fff;
+    background: #2CB67D;
+
+}
+
+.nmaaaaa {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+    color: #fff;
+}
+
+.men {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    color: #fff;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.imjlaar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+} */
+
+/* 0 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #0f0f0f;
+    color: white;
+}
+
+
+.contenir {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+.katta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.juu {
+    padding: 10px 15px;
+    border-radius: 10px;
+    border: none;
+    background: #7F5AF0;
+    color: white;
+}
+
+.meyin {
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #ccc;
+}
+
+.meyin p {
+    cursor: pointer;
+}
+
+.iuy {
+    color: #7F5AF0;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+.jkkk {
+    color: #bdbdbd;
+    margin-top: 15px;
+}
+
+.ppoii {
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: #7F5AF0;
+    border: none;
+    border-radius: 12px;
+    color: white;
+}
+
+section {
+    padding: 40px 20px;
+}
+
+.hoji2 {
+    text-align: center;
+    margin: 20px;
+}
+
+.sonlar {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    font-size: 22px;
+}
+
+.text {
+    margin-top: 10px;
+    color: #aaa;
+}
+
+
+.ranglarrrr {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+
+.hhh {
+    display: flex;
+    justify-content: center;
+    gap: 120px;
+}
+
+.bjjhg {
+    background: #7F5AF0;
+    padding: 10px 15px;
+    border-radius: 10px;
+    border: none;
+    color: white;
+}
+
+.yytt1 {
+    padding: 10px 15px;
+    border-radius: 10px;
+    border: 1px solid #7F5AF0;
+    background: transparent;
+    color: white;
+}
+
+.temur {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.Mardonboy {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.ssss {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background: #121212;
+    padding: 20px;
+    border-radius: 20px;
+    width: 300px;
+}
+
+.kjhf {
+    background: #7F5AF0;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 12px;
+    color: white;
+    margin-top: 15px;
+}
+
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    color: #aaa;
+} 
